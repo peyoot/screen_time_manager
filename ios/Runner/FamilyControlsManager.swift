@@ -185,7 +185,7 @@ final class FamilyControlsManager {
                 guard let presenter = Self.topPresenter() else { return }
                 presentPicker(from: presenter) { _ in }
             } else if let url = URL(string: UIApplication.openSettingsURLString) {
-                UIApplication.shared.open(url)
+                await UIApplication.shared.open(url)
             }
         }
     }

@@ -17,6 +17,9 @@
 		5A11000000000000000000A1 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 5A11000000000000000000A0 /* InfoPlist.strings */; };
 		97C146FE1CF9000F007C117D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FD1CF9000F007C117D /* Assets.xcassets */; };
 		97C147011CF9000F007C117D /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 97C146FF1CF9000F007C117D /* LaunchScreen.storyboard */; };
+		5A11000000000000000000B1 /* FamilyControlsManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11000000000000000000B4 /* FamilyControlsManager.swift */; };
+		5A11000000000000000000B2 /* ScreenMonitorChannels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11000000000000000000B5 /* ScreenMonitorChannels.swift */; };
+		5A11000000000000000000B3 /* ScreenTimeSharedConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5A11000000000000000000B6 /* ScreenTimeSharedConfig.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -62,6 +65,9 @@
 		97C147021CF9000F007C117D /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		5A11000000000000000000A2 /* zh-Hans */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hans"; path = "zh-Hans.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
 		5A11000000000000000000A3 /* zh-Hant */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "zh-Hant"; path = "zh-Hant.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
+		5A11000000000000000000B4 /* FamilyControlsManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FamilyControlsManager.swift; sourceTree = "<group>"; };
+		5A11000000000000000000B5 /* ScreenMonitorChannels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenMonitorChannels.swift; sourceTree = "<group>"; };
+		5A11000000000000000000B6 /* ScreenTimeSharedConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenTimeSharedConfig.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -76,6 +82,14 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		5A11000000000000000000B7 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				5A11000000000000000000B6 /* ScreenTimeSharedConfig.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
 		331C8082294A63A400263BE5 /* RunnerTests */ = {
 			isa = PBXGroup;
 			children = (
@@ -101,6 +115,7 @@
 			children = (
 				9740EEB11CF90186004384FC /* Flutter */,
 				97C146F01CF9000F007C117D /* Runner */,
+				5A11000000000000000000B7 /* Shared */,
 				97C146EF1CF9000F007C117D /* Products */,
 				331C8082294A63A400263BE5 /* RunnerTests */,
 			);
@@ -127,6 +142,8 @@
 				1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */,
 				74858FAE1ED2DC5600515810 /* AppDelegate.swift */,
 				7884E8672EC3CC0400C636F2 /* SceneDelegate.swift */,
+				5A11000000000000000000B4 /* FamilyControlsManager.swift */,
+				5A11000000000000000000B5 /* ScreenMonitorChannels.swift */,
 				74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */,
 			);
 			path = Runner;
@@ -291,6 +308,9 @@
 				74858FAF1ED2DC5600515810 /* AppDelegate.swift in Sources */,
 				1498D2341E8E89220040F4C2 /* GeneratedPluginRegistrant.m in Sources */,
 				7884E8682EC3CC0700C636F2 /* SceneDelegate.swift in Sources */,
+				5A11000000000000000000B1 /* FamilyControlsManager.swift in Sources */,
+				5A11000000000000000000B2 /* ScreenMonitorChannels.swift in Sources */,
+				5A11000000000000000000B3 /* ScreenTimeSharedConfig.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
