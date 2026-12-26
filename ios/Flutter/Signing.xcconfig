@@ -1,0 +1,10 @@
+// 真机签名团队配置（本文件被 Debug.xcconfig / Release.xcconfig 引用，
+// Runner 与 ScreenTimeMonitorExtension 两个 target 共用，自动签名）。
+//
+// 使用方法：在 Xcode → Settings → Accounts 登录 Apple ID 后，
+// 把 Personal Team 或开发者团队的 10 位 Team ID 填到下面等号右侧：
+//
+// DEVELOPMENT_TEAM = ABCDEFGHIJ
+//
+// Team ID 也可在 https://developer.apple.com/account 的 Membership 页面查看。
+// 模拟器构建无需填写，保持注释即可。
